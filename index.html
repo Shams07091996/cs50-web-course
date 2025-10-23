@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Search</title>
+        <style>
+            form{
+                display: flex;
+                margin: 0 auto;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                height: 100vh;
+            }
+
+            div{
+                display: flex;
+                direction: rtl;
+                gap: 15px; /* to put space between the links*/
+            }
+            
+            #searchbar{
+                display: flex;
+                border-radius: 10px;
+                height: 20px;
+                align-items: center;
+                justify-content: center;
+                margin: 0 auto;
+                width: 500px;
+                flex-direction: column;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <a href = file:///C:/Users/PC/Desktop/CS50%20DEV/exercises/Google%20Image%20search.html >Google Image search</a>
+            <a href = file:///C:/Users/PC/Desktop/CS50%20DEV/exercises/Google%20Advanced%20Search.html>Google advanced search</a>
+        </div>
+            <form action="https://www.google.com/search">
+                <input id="searchbar" type="text" name="q">
+
+            <div>
+                <input type="submit" name = "btnI" value="I am feeling lucky">
+                <input type="submit" name ="btnK" value="Google Search">
+                
+            </div>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Image search</title>
+    <style>
+        a {
+            display: flex;
+            direction: rtl;
+        }
+
+        form {
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            flex-direction: column;
+            /*--has to put for button to be under*/
+        }
+
+        #searchbar {
+            display: flex;
+            border-radius: 10px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <a href=file:///C:/Users/PC/Desktop/CS50%20DEV/exercises/index.html>Index</a>
+    <div>
+        <form action="https://www.google.com/search">
+            <input id="searchbar" type="text" name="q"> <!--has to be 'q' nothing else-->
+            <input type="hidden" name="tbm" value="isch">
+            <!--value = "isch" has to be there for image seacrh on google-->
+            <input type="submit" value="images search">
+        </form>
+    </div>
+</body>
+
+</html>

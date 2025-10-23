@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Advanced search</title>
+    <style>
+
+        body{
+            font-family: arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            float: right;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        a:hover{
+            text-decoration: underline;
+        }
+
+        .searchbar {
+            width: 200px;
+            padding: 5px 10px;
+
+        }
+
+        #label {
+            color: red;
+            margin-left: 20px;
+            padding-top: 30px;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        #title {
+            margin-top: 10px;
+            margin-left: 20px;
+        }
+
+        .search {
+            display: flex;
+            align-items: center;
+            margin: 15px 0;
+            margin-left: 20px;
+        }
+
+        .search p{
+            width: 200px;
+            margin: 0;
+            text-align: left;
+        }
+
+        #button{
+            color: white;
+            background-color: #4285F4;
+            font: 15px bold 30px;
+            margin-left: 20px;
+        }
+
+    </style>
+</head>
+
+<body>
+    <a href=file:///C:/Users/PC/Desktop/CS50%20DEV/exercises/index.html>Index</a>
+    <div id="label">
+        <strong>Advanced search</strong>
+    </div>
+
+    <hr>
+    
+    <div id="title">
+        <p>Find pages with..</p>
+    </div>
+    
+    <form action="https://www.google.com/search">
+
+    <div class=" search">
+        <p>all these words: </p>
+        <input class="searchbar" type="text" name="as_q">
+    </div>
+
+    <div class=" search">
+        <p>this exact word or phrase: </p>
+        <input class="searchbar" type="text" name="as_epq">
+    </div>
+
+    <div class=" search">
+        <p>any of these words: </p>
+        <input class="searchbar" type="text" name="as_oq">
+
+    </div>
+
+    <div class=" search">
+        <p>none of these words: </p>
+        <input class="searchbar" type="text" name="as_eq">
+    </div>
+
+    <div>
+        <button id="button" type="submit">Click me</button>
+    </div>
+
+    </form>
+</body>
+
+</html>
